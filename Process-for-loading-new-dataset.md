@@ -1,6 +1,6 @@
 see also `docs/updating.txt`
 
-If you want to upload a new dataset, update the local_data.py file and run
+If you want to upload a new dataset:
 
 ```
 #scp to remote server
