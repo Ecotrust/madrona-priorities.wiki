@@ -11,8 +11,8 @@ sh local_import.sh
 python manage.py clear_cache
 rm -rf /tmp/<app>-stache
 python manage.py precache
-chmod 775 /tmp/<app>-stache
-chown mperry:www-data /tmp/<app>-stache
+sudo chmod -R 775 /tmp/<app>-stache
+sudo chown -R mperry:www-data /tmp/<app>-stache
 touch ../deploy/wsgi.py
 sudo service celeryd_<app> restart
 # TEST
