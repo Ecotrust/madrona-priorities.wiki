@@ -22,8 +22,10 @@ Start with the normal stuff:
 
 11. Run `python setup.py install` in both the tilestache and madrona directories
 
-12. Exit back to local, try fab dev init again, to be stuffed by installing djmapnik
+12. comment out tilestache and madrona from the requirements.txt file in priorities
 
-13. Install djmapnik by hand (TODO: I forget how at the moment).
+13. Exit back to local, try fab dev init again, to be stuffed by installing djmapnik
 
-14. ...
+14. Install djmapnik by hand (TODO: I forget how at the moment).
+
+15. ...
