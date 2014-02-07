@@ -20,16 +20,19 @@ Start with the normal stuff:
 9. Exit back to local and run fab dev init, it will break on tilestache.
 
 10. `vagrant ssh` again, switch to venv, and run `pip install -r requirements.txt` inside of /usr/local/venv/madrona-priorities/src/tilestache and madrona
+   * This will likely require you to install djmapnik by hand: 
+   * `git clone https://github.com/springmeyer/djmapnik.git`
+   * `cd djmapnik`
+   * `python setup.py build && python setup.py install`
 
 11. Run `python setup.py install` in both the tilestache and madrona directories
 
 12. comment out tilestache and madrona from the requirements.txt file in priorities
 
-13. Exit back to local, try fab dev init again, to be stuffed by installing djmapnik
+13. Exit back to local, try fab dev init again
 
-14. Install djmapnik by hand:
-   * `git clone https://github.com/springmeyer/djmapnik.git`
-   * `cd djmapnik`
-   * `python setup.py build && python setup.py install`
+14. Some fixtures won't import (TODO)
 
-15. ...
+15. ssh in and in your virtual environment run `python manage.py install_media` to bring in the Madrona media
+
+16. from your local machine, rung `fab dev runserver` and navigate a browser to localhost:8000 voila! Everything except layers (suspected due to failed fixture imports, may also be tilestache... will review docs).
