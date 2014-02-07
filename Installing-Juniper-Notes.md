@@ -26,6 +26,9 @@ Start with the normal stuff:
 
 13. Exit back to local, try fab dev init again, to be stuffed by installing djmapnik
 
-14. Install djmapnik by hand (TODO: I forget how at the moment).
+14. Install djmapnik by hand:
+* `git clone https://github.com/springmeyer/djmapnik.git`
+* `cd djmapnik`
+* `python setup.py build && python setup.py install`
 
 15. ...
