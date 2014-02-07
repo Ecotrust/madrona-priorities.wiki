@@ -5,6 +5,7 @@ Start with the normal stuff:
 2. Clone the repo with `git clone -b blm-juniper ...`
 
 3. Check vagrant settings
+   * Note: This will not work with the django dev server if you don't map port 8000 to 8000
 
 4. Gather files to be imported (see README)
 
@@ -14,7 +15,7 @@ Start with the normal stuff:
 
 7. run vagrant ssh and set your virtualenv with `source /usr/local/venv/madrona-priorities/bin/activate`
 
-8. pip install --upgrade setuptools (this will avoid some errors, TODO: add to puppetfile)
+8. `sudo apt-get update && sudo apt-get upgrade && pip install --upgrade setuptools` (this will avoid some errors, TODO: add to puppetfile)
 
 9. Exit back to local and run fab dev init, it will break on tilestache.
 
