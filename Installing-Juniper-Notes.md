@@ -4,8 +4,9 @@ Start with the normal stuff:
 
 2. Clone the repo with `git clone -b blm-juniper ...`
 
-3. Check vagrant settings
-   * Note: This will not work with the django dev server if you don't map port 8000 to 8000
+3. Check vagrant, fabric, and django settings:
+   * If you don't map port 8000 to 8000 in the vagrantfile, you will need to update settings_local.py 'MEDIA_URL' and 'STATIC_URL' to aim at the right port. 
+   * If running multiple virtual machines and port 2222 isn't available, be sure to update the fabric file to point 'dev' at the correct ssh port.
 
 4. Gather files to be imported (see README)
 
